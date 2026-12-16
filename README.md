@@ -37,7 +37,7 @@ Toko ritel kecantikan mengelola ribuan transaksi dan ratusan SKU (*Stock Keeping
 ## 4. Dashboard Final & Poster A3
 
 ### Dashboard Interaktif (Tableau)
-![Dashboard Final Tableau](assets/dashboard_final.png)
+![Dashboard Final Tableau](assets/Dashboard_Final.png)
 
 **Ringkasan KPI (Februari – April 2026):**
 | Indikator KPI | Nilai Aktual |
@@ -48,7 +48,7 @@ Toko ritel kecantikan mengelola ribuan transaksi dan ratusan SKU (*Stock Keeping
 | **Rata-Rata Harga per Unit** | **Rp100.672** |
 
 ### Poster Data Story A3
-![Poster Data Story A3](assets/poster_a3.png)
+![Poster Data Story A3](assets/Poster_Visdat_Final.png)
 
 ---
 
